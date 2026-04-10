@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../ih"
+		},
+		{
+			"name": "cosa_jueva",
+			"path": "../../../../../../System/Volumes/Data/Users/jorgevargas/Downloads/cosa_jueva"
+		},
+		{
+			"name": "ESP32_Game",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
